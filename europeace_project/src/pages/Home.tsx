@@ -1,13 +1,13 @@
 import Button from '../components/Button'
 import Header from '../components/Header'
-import Page from '../components/Page'
+import PageTemplate from '../components/PageTemplate'
 import { Compendium, Dove, PlayButton } from '../Icons'
 
 function Home() {
 
     return (
         <>
-            <Page>
+            <PageTemplate>
                 <Header />
                 <section className="bg-sand p-20 flex flex-col items-center font-serif">
                     <h2 className="text-primary text-2xl md:text-4xl mb-2">Startpaket</h2>
@@ -46,7 +46,7 @@ function Home() {
                         </div>
                     </div>
                 </section>
-            </Page>
+            </PageTemplate>
         </>
     )
 }

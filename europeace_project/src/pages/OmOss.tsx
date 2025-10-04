@@ -1,9 +1,9 @@
-import Page from "../components/Page"
+import PageTemplate from "../components/PageTemplate"
 
-function Texter() {
+function OmOss() {
 
     return (
-        <Page>
+        <PageTemplate>
             <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden">
                 <article className="size-100">
                     <h1 className="text-2xl font-bold">Om oss</h1>
@@ -14,8 +14,8 @@ function Texter() {
                         och spridning genom fredscirklarna.</p>
                 </article>
             </section>
-        </Page>
+        </PageTemplate>
     )
 }
 
-export default Texter
+export default OmOss

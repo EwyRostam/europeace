@@ -12,7 +12,7 @@ export default function NavBar() {
 
 
     return (
-        <nav className="bg-white dark:bg-gray-900 fixed w-full z-20 top-0 start-0 border-b border-gray-200 dark:border-gray-600">
+        <nav className="bg-white dark:bg-gray-900 sticky w-full z-20 top-0 start-0 border-b border-gray-200 dark:border-gray-600">
             <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
                 <span className="hidden md:block self-center text-2xl font-semibold whitespace-nowrap text-black dark:text-white sm:text-2xl">Europeace.org</span>
                 <div className="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">

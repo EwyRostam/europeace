@@ -4,7 +4,7 @@ type Props = {
     children: React.ReactNode;
 }
 
-export default function Page({ children }: Props) {
+export default function PageTemplate({ children }: Props) {
 
     return (
         <section className="w-full h-screen">

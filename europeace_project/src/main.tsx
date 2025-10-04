@@ -6,6 +6,9 @@ import Home from './pages/Home';
 import Video from './pages/Video';
 import Texter from './pages/Texter';
 import OmOss from './pages/OmOss';
+import Tacksamhet from './pages/Tacksamhet';
+import Integritet from './pages/Integritet';
+
 
 const router = createBrowserRouter([
   {
@@ -31,11 +34,19 @@ const router = createBrowserRouter([
   {
     path: "/info",
     element: <OmOss />,
+  },
+  {
+    path: "/krediter",
+    element: <Tacksamhet />,
+  },
+  {
+    path: "/integritet",
+    element: <Integritet />,
   }
 ]);
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
-        <RouterProvider router={router} />
+    <RouterProvider router={router} />
   </React.StrictMode>,
 )
