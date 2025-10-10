@@ -6,7 +6,7 @@ type Props = {
 
 export default function IconCircle({className, children, onClick}: Props) {
   return (
-    <span onClick={onClick} className={`flex items-center justify-center size-20 rounded-full border-2 border-black p-5 ${className}`}>
+    <span onClick={onClick} className={`cursor-pointer size-14 sm:size-16 md:size-18 flex items-center justify-center rounded-full border-2 border-black p-5 ${className}`}>
       {children}
     </span>
   );

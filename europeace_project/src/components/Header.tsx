@@ -3,7 +3,6 @@ import Button from "./Button";
 import { Cross } from "../Icons";
 
 const images = [
-  "/images/holding-globe.png",
   "/images/IMG_0891.jpeg",
   "/images/IMG_0892.jpeg",
   "/images/IMG_0893.jpeg",
@@ -26,12 +25,14 @@ export default function Header() {
 
   return (
     viewVideo ?
-      <div className="relative">
+      <div className="relative flex justify-center min-h-screen">
         <Cross onClick={() => setViewVideo(false)} className="absolute top-2 right-2 z-10 size-10 stroke-white cursor-pointer" />
-        <video className="w-full h-full rounded-lg object-cover" controls autoPlay>
-          <source src="/videos/Introduktionsvideo.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
+        <div className="w-400 h-195">
+          <iframe className="w-full h-full rounded-lg object-cover" src="https://www.youtube.com/embed/imNKDv4KfXU?si=VV7l_gnfyWsm-aA3&autoplay=1" 
+          title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          referrerPolicy="strict-origin-when-cross-origin"
+          ></iframe>
+        </div>
       </div>
       :
       <header className="relative min-h-screen flex items-center justify-center overflow-hidden">

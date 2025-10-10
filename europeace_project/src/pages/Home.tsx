@@ -1,3 +1,4 @@
+import saveAs from 'file-saver'
 import Button from '../components/Button'
 import Header from '../components/Header'
 import PageTemplate from '../components/PageTemplate'
@@ -22,16 +23,15 @@ function Home() {
                             <Dove />
                         </div>
                     </div>
-                    <Button color={"green"}>Ladda ned startpaket</Button>
+                    <Button onClick={() => saveAs("/documents/Kompenium_english.pdf", "freds_kompendium.pdf")} color={"green"}>
+                        Ladda ned startpaket
+                    </Button>
                 </section>
                 <section className="text-primary bg-white p-20 flex flex-col items-center font-serif">
                     <h2 className="text-center text-2xl md:text-4xl mb-2">Fredsaktivist sökes</h2>
                     <div className="flex flex-col md:flex-row items-start gap-6">
                         <div className="w-[320px] h-[220px] md:w-[340px]">
-                            <video className="w-full h-full rounded-lg object-cover" controls>
-                                <source src="/videos/Aktivistfilmen.mp4" type="video/mp4" />
-                                Your browser does not support the video tag.
-                            </video>
+                            <iframe className="w-full h-full rounded-lg object-cover" src="https://www.youtube.com/embed/AF9ICzGnThs?si=r7HXTYZDTCDDJ0dd" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin"></iframe>
                         </div>
                         <div className="w-[320px] h-[220px] md:w-[340px] flex flex-col justify-between">
                             <p className="text-center md:text-left md:truncate md:overflow-hidden">

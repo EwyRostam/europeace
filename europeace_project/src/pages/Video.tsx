@@ -26,16 +26,25 @@ function Video() {
 
     return (
         <PageTemplate>
-            <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden">
-                <div className="w-200 h-113">
-                    <iframe className="w-full h-full rounded-xl" src={videoLink} title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+            <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden px-4 sm:px-6 lg:px-8 py-12">
+                <div className="w-full max-w-5xl aspect-video">
+                    <iframe className="w-full h-full rounded-xl"
+                        src={videoLink} title="YouTube video player"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerPolicy="strict-origin-when-cross-origin" allowFullScreen>
+                    </iframe>
                 </div>
-                <div className="flex p-10 justify-between w-full">
+                <div className="flex justify-between w-full py-6 sm:py-8">
                     <IconCircle className={visibilityLeft} onClick={() => {
                         setVideoLink(videoLinks[currentIndex - 1]);
                     }}>
                         <LeftArrow />
                     </IconCircle>
+
+                    <p className="text-sm sm:text-base text-gray-700 font-serif">
+                        Steg {currentIndex + 1} av {videoLinks.length}
+                    </p>
+
                     <IconCircle className={visibilityRight} onClick={() => {
                         setVideoLink(videoLinks[currentIndex + 1]);
                     }}>

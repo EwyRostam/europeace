@@ -72,7 +72,7 @@ export const Dove = ({ className = "size-20 stroke-primary fill-primary", stroke
     </svg>
 )
 
-export const RightArrow = ({ className = "size-20 stroke-black", stroke = "2" }: Props) => (
+export const RightArrow = ({ className = "size-8 sm:size-10 md:size-14 stroke-black", stroke = "2" }: Props) => (
     <svg xmlns="http://www.w3.org/2000/svg"
         viewBox="-19.04 0 75.804 75.804"
         className={className}
@@ -83,7 +83,7 @@ export const RightArrow = ({ className = "size-20 stroke-black", stroke = "2" }:
     </svg>
 )
 
-export const LeftArrow = ({ className = "size-20 stroke-black", stroke = "2" }: Props) => (
+export const LeftArrow = ({ className = "size-8 sm:size-10 md:size-14 stroke-black", stroke = "2" }: Props) => (
     <svg xmlns="http://www.w3.org/2000/svg"
         className={className}
         stroke-width={stroke}
